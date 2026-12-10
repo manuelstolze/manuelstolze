@@ -20,7 +20,7 @@ flowchart LR
 
 ### 🛠️ Things I'm building
 
-- 🐚 **Nautilus** *(private)*: an agent-driven dev workflow. It specs, plans, and delegates changes, and logs every decision.
+- 🐚 [**Nautilus**](https://github.com/manuelstolze/nautilus-bridge): an agent-driven dev workflow. It specs, plans, and delegates changes, and logs every decision.
 - 🏮 [**ai-lantern**](https://github.com/manuelstolze/ai-lantern): agent skills for technical spikes and evidence-backed research.
 - 🧠 [**cortex-baseline**](https://github.com/manuelstolze/cortex-baseline): a Markdown second brain and developer memory for agents.
 - 🧩 **pi-integrations** *(private)*: extensions and skills for the Pi coding agent.
